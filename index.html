@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amazon S3 Complete Guide</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: rgba(0,0,0,0.6);
+    padding: 20px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    position: sticky;
+    top: 0;
+}
+
+nav {
+    text-align: center;
+    padding: 10px;
+    background: rgba(255,255,255,0.1);
+}
+
+nav a {
+    color: #00f7ff;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+section {
+    padding: 40px;
+    margin: 20px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    transition: transform 0.3s;
+}
+
+section:hover {
+    transform: scale(1.02);
+}
+
+h2 {
+    color: #00f7ff;
+}
+
+ul li {
+    margin: 8px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td {
+    border: 1px solid white;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    background: #00f7ff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: yellow;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.6);
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    ☁️ Amazon S3 Complete Guide (B.Tech 1st Year)
+</header>
+
+<nav>
+    <a href="#what">What is S3</a>
+    <a href="#concepts">Concepts</a>
+    <a href="#features">Features</a>
+    <a href="#classes">Storage Classes</a>
+    <a href="#lab">Practical Lab</a>
+</nav>
+
+<section id="what">
+<h2>What is Amazon S3?</h2>
+<p>Amazon S3 (Simple Storage Service) is a cloud storage service provided by AWS.</p>
+<p>It is used to store and retrieve any amount of data from anywhere on the internet.</p>
+</section>
+
+<section id="concepts">
+<h2>Basic Concepts</h2>
+<ul>
+<li><b>Bucket:</b> Container that stores objects.</li>
+<li><b>Object:</b> Actual file stored in S3.</li>
+<li><b>Key:</b> Name/path of the file.</li>
+</ul>
+</section>
+
+<section id="features">
+<h2>Important Features</h2>
+<ul>
+<li>99.999999999% Durability</li>
+<li>High Availability</li>
+<li>Unlimited Scalability</li>
+<li>Strong Security</li>
+</ul>
+
+<button onclick="showMessage()">Click to See Fun Fact</button>
+<p id="funFact" class="hidden">😄 If you store 10 million files, maybe 1 file lost in 10,000 years!</p>
+</section>
+
+<section id="classes">
+<h2>S3 Storage Classes</h2>
+<table>
+<tr>
+<th>Storage Type</th>
+<th>Usage</th>
+</tr>
+<tr>
+<td>S3 Standard</td>
+<td>Frequently accessed data</td>
+</tr>
+<tr>
+<td>Intelligent-Tiering</td>
+<td>Automatic cost optimization</td>
+</tr>
+<tr>
+<td>Standard-IA</td>
+<td>Infrequent access</td>
+</tr>
+<tr>
+<td>Glacier</td>
+<td>Archive storage</td>
+</tr>
+<tr>
+<td>Deep Archive</td>
+<td>Very low cost, slow retrieval</td>
+</tr>
+</table>
+</section>
+
+<section id="lab">
+<h2>Small Practical Lab</h2>
+<ol>
+<li>Login to AWS Console</li>
+<li>Create a bucket</li>
+<li>Upload hello.txt</li>
+<li>Enable versioning</li>
+<li>Upload modified file again</li>
+</ol>
+</section>
+
+<footer>
+    © 2026 B.Tech Cloud Computing Project | Made with ❤️
+</footer>
+
+<script>
+function showMessage() {
+    var fact = document.getElementById("funFact");
+    fact.classList.toggle("hidden");
+}
+
+// Smooth scrolling effect
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+            behavior: "smooth"
+        });
+    });
+});
+</script>
+
+</body>
+</html>
